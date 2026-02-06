@@ -1,0 +1,46 @@
+---
+import BaseButton from "./BaseButton.astro";
+---
+
+<header>
+  <div class="container header-inner">
+    <a href="#" class="logo">
+      <span class="logo-main">Ad<span class="highlight">key</span><span class="logo-tm">TM</span></span>
+      <span class="logo-text">Prod</span>
+    </a>
+
+    <nav class="nav-desktop">
+      <ul class="nav-links">
+        <li><a href="#">Accueil</a></li>
+        <li><a href="#">Photographie</a></li>
+        <li><a href="#">Équipe de Tournage</a></li>
+        <li><a href="/drone-maroc/">Drone</a></li>
+        <li><a href="#">Zones d'interventions</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <BaseButton href="/contact/" class="btn-contact">Demander un devis</BaseButton>
+        <span class="lang-toggle">EN</span>
+      </div>
+    </nav>
+
+    <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-nav-links">
+      <li><a href="#" onclick="toggleMobileMenu()">Accueil</a></li>
+      <li><a href="#" onclick="toggleMobileMenu()">Photographie</a></li>
+      <li><a href="#" onclick="toggleMobileMenu()">Équipe de Tournage</a></li>
+      <li><a href="/drone-maroc/" onclick="toggleMobileMenu()">Drone</a></li>
+      <li><a href="#" onclick="toggleMobileMenu()">Zones d'interventions</a></li>
+    </ul>
+    <BaseButton href="/contact/" class="mobile-cta">Demander un devis</BaseButton>
+  </div>
+</header>
+

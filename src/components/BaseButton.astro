@@ -1,0 +1,36 @@
+---
+export interface Props {
+  href?: string;
+  class?: string;
+  id?: string;
+  ariaLabel?: string;
+  type?: "button" | "submit" | "reset";
+  onClick?: string;
+}
+
+const {
+  href,
+  class: className = "",
+  id,
+  ariaLabel,
+  type = "button",
+  onClick,
+} = Astro.props;
+---
+
+{href ? (
+  <a href={href} class={className} id={id} aria-label={ariaLabel}>
+    <slot />
+  </a>
+) : (
+  <button
+    class={className}
+    id={id}
+    type={type}
+    aria-label={ariaLabel}
+    onclick={onClick}
+  >
+    <slot />
+  </button>
+)}
+
